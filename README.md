@@ -1,4 +1,8 @@
-# apex
+<img width="921" height="398" alt="image" src="https://github.com/user-attachments/assets/a1f9ddf1-fd77-438f-9a23-b1b501ea7c7c" />
+
+
+
+# Apex
 
 A CLI-driven API security scanner testing REST APIs against the OWASP API Security Top 10. Maps the attack surface — including OpenAPI/Swagger-aware discovery — then runs targeted, concurrent checks for broken auth, weak JWT secrets, IDOR, mass assignment, and more.
 
